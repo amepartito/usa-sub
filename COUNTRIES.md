@@ -1,6 +1,6 @@
 # 🌐 فهرست خودکار کشورهای Shadowmere و QR Code
 
-**62 کشور · 1877 کانفیگ** در آخرین دریافت موفق.
+**63 کشور · 1865 کانفیگ** در آخرین دریافت موفق.
 
 **قالب لینک ساب:** `https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/<code>`
 
@@ -16,26 +16,27 @@
 | 🇧🇬 | — | Bulgaria | `bg` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/bg) | [📷 QR](qr/bg.png) |
 | 🇧🇷 | برزیل | Brazil | `br` | 16 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/br) | [📷 QR](qr/br.png) |
 | 🇨🇦 | کانادا | Canada | `ca` | 34 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ca) | [📷 QR](qr/ca.png) |
-| 🇨🇭 | سوئیس | Switzerland | `ch` | 31 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ch) | [📷 QR](qr/ch.png) |
+| 🇨🇭 | سوئیس | Switzerland | `ch` | 32 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ch) | [📷 QR](qr/ch.png) |
 | 🇨🇱 | شیلی | Chile | `cl` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/cl) | [📷 QR](qr/cl.png) |
 | 🇨🇴 | — | Colombia | `co` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/co) | [📷 QR](qr/co.png) |
 | 🇨🇿 | چک | Czechia | `cz` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/cz) | [📷 QR](qr/cz.png) |
-| 🇩🇪 | آلمان | Germany | `de` | 99 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/de) | [📷 QR](qr/de.png) |
+| 🇩🇪 | آلمان | Germany | `de` | 97 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/de) | [📷 QR](qr/de.png) |
 | 🇪🇪 | — | Estonia | `ee` | 3 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ee) | [📷 QR](qr/ee.png) |
 | 🇪🇬 | مصر | Egypt | `eg` | 1 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/eg) | [📷 QR](qr/eg.png) |
 | 🇪🇸 | اسپانیا | Spain | `es` | 22 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/es) | [📷 QR](qr/es.png) |
 | 🇫🇮 | فنلاند | Finland | `fi` | 3 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/fi) | [📷 QR](qr/fi.png) |
-| 🇫🇷 | فرانسه | France | `fr` | 156 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/fr) | [📷 QR](qr/fr.png) |
-| 🇬🇧 | بریتانیا | United Kingdom | `gb` | 114 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/gb) | [📷 QR](qr/gb.png) |
+| 🇫🇷 | فرانسه | France | `fr` | 142 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/fr) | [📷 QR](qr/fr.png) |
+| 🇬🇧 | بریتانیا | United Kingdom | `gb` | 112 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/gb) | [📷 QR](qr/gb.png) |
 | 🇭🇰 | هنگ‌کنگ | Hong Kong | `hk` | 5 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/hk) | [📷 QR](qr/hk.png) |
 | 🇭🇷 | — | Croatia | `hr` | 3 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/hr) | [📷 QR](qr/hr.png) |
 | 🇮🇩 | اندونزی | Indonesia | `id` | 1 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/id) | [📷 QR](qr/id.png) |
 | 🇮🇪 | ایرلند | Ireland | `ie` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ie) | [📷 QR](qr/ie.png) |
 | 🇮🇱 | اسرائیل | Israel | `il` | 4 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/il) | [📷 QR](qr/il.png) |
 | 🇮🇳 | هند | India | `in` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/in) | [📷 QR](qr/in.png) |
+| 🇮🇷 | ایران | Iran | `ir` | 6 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ir) | [📷 QR](qr/ir.png) |
 | 🇮🇸 | — | Iceland | `is` | 3 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/is) | [📷 QR](qr/is.png) |
-| 🇮🇹 | ایتالیا | Italy | `it` | 42 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/it) | [📷 QR](qr/it.png) |
-| 🇯🇵 | ژاپن | Japan | `jp` | 57 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/jp) | [📷 QR](qr/jp.png) |
+| 🇮🇹 | ایتالیا | Italy | `it` | 43 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/it) | [📷 QR](qr/it.png) |
+| 🇯🇵 | ژاپن | Japan | `jp` | 54 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/jp) | [📷 QR](qr/jp.png) |
 | 🇰🇭 | — | Cambodia | `kh` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/kh) | [📷 QR](qr/kh.png) |
 | 🇰🇷 | کره جنوبی | South Korea | `kr` | 7 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/kr) | [📷 QR](qr/kr.png) |
 | 🇰🇿 | — | Kazakhstan | `kz` | 1 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/kz) | [📷 QR](qr/kz.png) |
@@ -47,7 +48,7 @@
 | 🇲🇽 | مکزیک | Mexico | `mx` | 4 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/mx) | [📷 QR](qr/mx.png) |
 | 🇲🇾 | مالزی | Malaysia | `my` | 3 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/my) | [📷 QR](qr/my.png) |
 | 🇳🇬 | — | Nigeria | `ng` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ng) | [📷 QR](qr/ng.png) |
-| 🇳🇱 | هلند | The Netherlands | `nl` | 120 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/nl) | [📷 QR](qr/nl.png) |
+| 🇳🇱 | هلند | The Netherlands | `nl` | 117 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/nl) | [📷 QR](qr/nl.png) |
 | 🇳🇴 | نروژ | Norway | `no` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/no) | [📷 QR](qr/no.png) |
 | 🇳🇵 | — | Nepal | `np` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/np) | [📷 QR](qr/np.png) |
 | 🇳🇿 | نیوزیلند | New Zealand | `nz` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/nz) | [📷 QR](qr/nz.png) |
@@ -59,15 +60,15 @@
 | 🇷🇸 | — | Serbia | `rs` | 1 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/rs) | [📷 QR](qr/rs.png) |
 | 🇷🇺 | روسیه | Russia | `ru` | 14 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ru) | [📷 QR](qr/ru.png) |
 | 🇸🇪 | سوئد | Sweden | `se` | 15 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/se) | [📷 QR](qr/se.png) |
-| 🇸🇬 | سنگاپور | Singapore | `sg` | 11 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/sg) | [📷 QR](qr/sg.png) |
+| 🇸🇬 | سنگاپور | Singapore | `sg` | 12 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/sg) | [📷 QR](qr/sg.png) |
 | 🇸🇰 | — | Slovakia | `sk` | 4 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/sk) | [📷 QR](qr/sk.png) |
 | 🇹🇭 | تایلند | Thailand | `th` | 1 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/th) | [📷 QR](qr/th.png) |
 | 🇹🇯 | — | Tajikistan | `tj` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/tj) | [📷 QR](qr/tj.png) |
 | 🇹🇲 | — | Turkmenistan | `tm` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/tm) | [📷 QR](qr/tm.png) |
-| 🇹🇷 | ترکیه | Türkiye | `tr` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/tr) | [📷 QR](qr/tr.png) |
-| 🇹🇼 | تایوان | Taiwan | `tw` | 2 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/tw) | [📷 QR](qr/tw.png) |
+| 🇹🇷 | ترکیه | Türkiye | `tr` | 3 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/tr) | [📷 QR](qr/tr.png) |
+| 🇹🇼 | تایوان | Taiwan | `tw` | 3 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/tw) | [📷 QR](qr/tw.png) |
 | 🇺🇦 | اوکراین | Ukraine | `ua` | 6 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/ua) | [📷 QR](qr/ua.png) |
-| 🇺🇸 | آمریکا | United States | `us` | 988 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/us) | [📷 QR](qr/us.png) |
+| 🇺🇸 | آمریکا | United States | `us` | 989 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/us) | [📷 QR](qr/us.png) |
 | 🇻🇳 | ویتنام | Vietnam | `vn` | 4 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/vn) | [📷 QR](qr/vn.png) |
 | 🇿🇦 | آفریقای جنوبی | South Africa | `za` | 4 | [لینک ساب](https://raw.githubusercontent.com/amepartito/usa-sub/main/subs/za) | [📷 QR](qr/za.png) |
 
